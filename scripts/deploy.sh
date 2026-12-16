@@ -201,7 +201,7 @@ try:
         )
     )
     print(f"  Created Model Armor template: {parent}/templates/{template_id}")
-except exceptions.AlreadyExists:
+except (exceptions.AlreadyExists, exceptions.Conflict):
     print(f"  Model Armor template already exists: {parent}/templates/{template_id}")
 PYEOF
 
